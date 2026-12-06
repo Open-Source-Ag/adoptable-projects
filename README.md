@@ -2,7 +2,7 @@
 
 **Status, December 2026:** Early stage. Research and review in progress.
 
-Open Source Ag (501(c)(3)) is a grow-to-donate CCOF USDA Certified Organic small farm, nonprofit, and IoT Lab that researches affordable, open-source tools for small and mid-sized farms, ranches, vineyards, orchards, and community growing operations. This repository focuses on IoT and AI projects that can be adopted, adapted, updated, improved, and stewarded so they become more useful in real farm settings.
+Open Source Ag (501(c)(3)) is a grow-to-donate CCOF USDA Certified Organic small farm, nonprofit, and Precision Ag Lab that researches affordable, open-source tools for small and mid-sized farms, ranches, vineyards, orchards, and community growing operations. This repository focuses on IoT and AI projects that can be adopted, adapted, updated, improved, and stewarded so they become more useful in real farm settings.
 
 ## What this repository is for
 
