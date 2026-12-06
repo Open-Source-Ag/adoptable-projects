@@ -74,7 +74,7 @@ This helps separate projects that are only interesting from projects that are re
 
 ## Preferred technical direction
 
-Open Source Agriculture is especially interested in low-cost, local-first systems using Raspberry Pi, Python, LoRaWAN, Wi-Sun, or similar radios, Bluetooth workflows, reused phones, and older laptops where practical. Projects that depend entirely on paid cloud services may still be worth reviewing, but they are stronger candidates when they can be converted to local or self-hosted use.
+Open Source Agriculture is especially interested in low-cost, local-first systems using Raspberry Pi, Python, small cameras, reused phones, and refurbished laptops where practical. Projects that depend entirely on paid cloud services may still be worth reviewing, but they are stronger candidates when they can be converted to local or self-hosted use.
 ## Stewardship model
 
 This repository supports a stewardship approach, not just a code archive. Some projects may remain research references. Others may become workshop examples, field-test candidates, documentation projects, co-maintained tools, or adoption pilots on working farms.
@@ -91,7 +91,7 @@ Possible stewardship paths include:
 
 ## Collaboration
 
-Useful collaborators may include growers, ranchers, orchardists, vineyard operators, makers, maintainers, students, apprentices, engineers, and researchers who want to help bring open tools into real agricultural use. This work benefits from practical field knowledge as much as technical skill, especially when deciding whether a tool solves a real problem under real farm conditions.
+Useful collaborators may include growers, ranchers, orchardists, vineyard operators, makers, maintainers, students, apprentices, engineers, and researchers who want to bring open tools into real agricultural use. This work benefits from practical field knowledge as much as technical skill, especially when deciding whether a tool solves a real problem under real farm conditions.
 
 Contributions may include:
 
